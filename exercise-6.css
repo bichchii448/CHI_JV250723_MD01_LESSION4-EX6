@@ -1,0 +1,28 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+h1 {
+    color: navy;
+    margin: 3px;
+    padding: 4px;
+    text-align: center;
+}
+p {
+    text-align: center;
+    margin: 3px;
+    padding: 4px;
+
+}
+button:hover {
+    background-color: green;
+    color: white;
+    text-align: center;
+}
+button {
+    background-color: rgb(234, 228, 228);
+    color: black;
+    border-radius: 1px;
+    text-align: center;
+}
